@@ -6,7 +6,7 @@ description: links and more!
 
 # Site navigation
 header_pages:
-  - about.md
+  - index.md
   - contact.md
 
 # Author profile
